@@ -3,7 +3,7 @@
 
 # Afterglow packages
 
-This repository is the reviewed index of the Luau packages of [Afterglow](https://github.com/phosphor-works/Afterglow).
+This repository is the reviewed index of the Luau packages of [Afterglow](https://github.com/phosphorworks/Afterglow).
 Each entry points to the source of a package and pins the versions that a review accepted. The repository holds no
 package files.
 
@@ -20,20 +20,20 @@ package files.
 ## Use
 
 Afterglow reads the published index from
-`https://raw.githubusercontent.com/phosphor-works/afterglow-packages/main/index.json`.
+`https://raw.githubusercontent.com/phosphorworks/afterglow-packages/main/index.json`.
 
 ```sh
 afterglow pkg search WORDS   # find a package
 afterglow pkg add ID         # install it by its ID
 ```
 
-The [package documentation of Afterglow](https://github.com/phosphor-works/Afterglow/blob/main/docs/PACKAGES.md) tells
+The [package documentation of Afterglow](https://github.com/phosphorworks/Afterglow/blob/main/docs/PACKAGES.md) tells
 how indexes, installs and updates work.
 
 ## Add a package
 
 1. Publish the package in a public Git repository, and tag each version `vX.Y.Z` with the version of its
-   `package.json`. The [package template](https://github.com/phosphor-works/workspace/tree/main/templates/afterglow-package)
+   `package.json`. The [package template](https://github.com/phosphorworks/workspace/tree/main/templates/afterglow-package)
    has a check of what `afterglow pkg add` accepts.
 2. Add `packages/<id>.json`, with the ID of the package as the file name.
 3. Run `python3 -I tools/index.py build` to write `index.json`.
